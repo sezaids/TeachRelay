@@ -1,0 +1,6 @@
+{
+  "name": "TeachRelay",
+  "description": "Learn. Teach. Inspire. An AI-powered peer teaching platform using Gemini virtual students, interactive whiteboard and Python sandbox, evidence-based teaching evaluations, peer teacher qualification, and live AI-supervised classrooms.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
